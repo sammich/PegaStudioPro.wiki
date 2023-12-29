@@ -10,14 +10,18 @@ Collection of design/development guidelines I've been following. Some of these c
     - Would it be simpler to make a 'PSP' copy, and refer to it from our modified calling rule?
     - For example, the branch landing page rules table is populated from an activity and report that's also called from a number of other rules. Our additions could have side effects for those rules, one of which is a slightly increased execution time due to the extra join on the RD. It was refactored to make a 'carbon copy' or PSP copy of the rules and leave the OOTB rules untouched (after withdrawing)
 
-## Testing
+## Override testing
 
-- a
+- If the rule was originally built before the earliest PSP supported version (e.g. pre-`08-06-04`) then we only do full testing on the current platform version, currently 8.23.0. Then we just do regression testing for all supported platform versions before release
+- If the rule has multiple OOTB versions
 
 ## When overriding an OOTB rule
 
 - Fill out the 'Modding notes' in the side bar
+    - Light notes on what was changed, and why
+    - These notes will be used when we need to rebuild the rule when an update/patch ships a new version of the rule
 - Fill out the 'copied from version'. Get the value from the modified sibling popup
+- Check all calling rules/references to the overridden rule (also use 'All content' search) to confirm that you will NOT have side effects. We can't be 100% certain, but should have a good understanding of peripheral rules
 
 If making a PSP copy of the rule, the above should also be followed.
 
@@ -43,3 +47,24 @@ When an OOTB rule is being overridden, we should check all PSP's supported platf
         - 08-07-04
         - 08-07-01
         - 08-03-01
+
+## Supporting new platform versions (minor, patch)
+
+The procedure is the same if it's a minor (8.8.x) or minor (8.x):
+
+- Open the 'PSP' rule report from the rule sidebar. It's the 'Report' link below the modding metadata section
+- The rule report has two tabs: Overrides, and Supporting
+- The Overrides report lists all the rules that have a 'Copied from RS version' modding metadata
+- (Here's the boring part) Open every rule one by one:
+    - Check 'Siblings' and check if there's a new OOTB version of that override rule
+    - If there is a new version, you will need to create a new copy of it (see section 'Creating the override') and manually re-apply all the modifications, based on the modding notes and comments from the earlier modified copy. There may have been non-trivial/non-bug fix changes in the new rule, so be mindful of blindly re-applying the modifications
+    - Otherwise, continue to the next rule
+    - For a PSP or carbon copy rule (e.g. `PSP_pzGetRulesInBranch`) you will need to search for the OOTB rule by name and do the same
+
+A major version (whenever it happens) will use a new component version, with major skim. But otherwise the above will apply.
+
+## Other remarks
+
+This component's development is relatively sustainable mainly due to the fact that Dev Studio isn't undergoing major development. If you look at the rules in the main ruleset for the component, there aren't many rules outside of the base version (08-06-01).
+
+So on one hand, if the Dev Studio team decides to implement some of PSP's changes, it ironically makes maintaining PSP a little harder. On the other hand, it means more people get a better Dev Studio experience (those who can't/won't install PSP).
