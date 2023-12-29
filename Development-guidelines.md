@@ -1,7 +1,7 @@
 Collection of design/development guidelines I've been following. Some of these came later in development so it might not be applied throughout (yet).
 
-- New global classes should go under `PegaStudioPro`
-- All new rules not under `PegaStudioPro` class must be prefixed with `PSP_`. Includes classless rules (e.g. instances and controls)
+- New classes should go under `PegaStudioPro`
+- All new rules not under `PegaStudioPro` class must be prefixed with `PSP_`. Includes classless rules (e.g. Controls)
 - The component should not introduce metadata into packaged code
 - The component **must not** modify any runtime rules (e.g. Process Engine etc.)
 - Consider if a rule should be overridden or copied
@@ -9,6 +9,16 @@ Collection of design/development guidelines I've been following. Some of these c
     - Confirm that it doesn't affect the other consumers
     - Would it be simpler to make a 'PSP' copy, and refer to it from our modified calling rule?
     - For example, the branch landing page rules table is populated from an activity and report that's also called from a number of other rules. Our additions could have side effects for those rules, one of which is a slightly increased execution time due to the extra join on the RD. It was refactored to make a 'carbon copy' or PSP copy of the rules and leave the OOTB rules untouched (after withdrawing)
+- Minimise the number of overridden rules to support any particular feature
+- When adding a new configuration
+   - Open the config record (`class`) and update it to reference the Component instead of the PSP dev app
+   - Wrap the config usage in a When rule
+   - See how other configs are implemented
+   - Set a meaningful default
+- Consider if the feature should be an opt-in or opt-out feature
+   - Component default enabled (shipped in config)
+   - Enabled via PSP user config (see DT which defaults user values)
+- Document the new feature on the Miro board!
 
 ## Override testing
 
@@ -27,7 +37,8 @@ If making a PSP copy of the rule, the above should also be followed.
 
 ## Meta
 
-- All development of the component must be done using the 'PSP Dev' application. It provides supporting rules to support the component's development
+- All development of the component must be done on the 'PSP Dev' application. It provides supporting rules to support the component's development
+- There is a packaging activity that downloads the RAP automatically
 
 ## Verifying overrides
 
@@ -69,6 +80,12 @@ The procedure is the same if it's a minor (8.8.x) or minor (8.x):
     - For a PSP or carbon copy rule (e.g. `PSP_pzGetRulesInBranch`) you will need to search for the OOTB rule by name and do the same
 
 A major version (whenever it happens) will use a new component version, with major skim. But otherwise the above will apply.
+
+## Refactoring, Withdrawing
+
+If for any reason, a PSP component rule is not needed either due to refactoring or other, withdraw (or block) the rule.
+
+Do **not** delete a rule that's been released. We must ship the unavailable rules to make them unavailable on the installed system.
 
 ## Other remarks
 
