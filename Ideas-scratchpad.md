@@ -1,4 +1,4 @@
-A mildly curated list of ideas in rough order.
+A mildly curated list of ideas in rough order of development priority/ease.
 
 ## Regular ideas
 
