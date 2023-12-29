@@ -5,25 +5,34 @@ A mildly curated list of ideas in rough order of development priority/ease.
 - Add to Data page rule form the 'pass parameter page' indicators like those added for in DTs and Activities
     - Or even try embedding the whole parameter form (need a replacement for the parameter validation on the FA, though)
 - Restore/Enable the feature to allow optimisation of an arbitrary property. The current wizard has a hidden step controlled by a toggle and parameter you can't actually get to. We want to re-enable it so you can use that part of the wizard to optimise a property that's higher in your class hierarchy without needing to copy it into your class first (temporarily)
+    - `PegaAccel-Task-OptimizeProperty`
+    - `rulename:Rule-Navigation RULE-OBJ-PROPERTY!PZRULEFORMTOOLBARMENU`
+    - The trick here is that the When rule which displays the optional step (`pzCheckValuesForPropertyOptimization`) should only display once for that wizard run. And we want to minimise the rules that are overridden to support this
 - Add to the PSP Tracer menu a 'Terminate my tracer session' action, for those rare situations it's running without a window (save you a trip to Admin Studio)
 - Add an control/action/something to quickly view the 'code' in an expression field that's wider than the control
-- A 'read only' preview (like Activity) for Data Transforms
+- A 'read only' preview (like Activity) for Data Transforms. Should be a implemented as pseudocode.
 - When checking in a rule, and you're using work items, present a list of recent work items you can click on to populate the field instead of typing or using the default work item in Dev Studio
+    - Would need a source for 'recent' work items for the user. Investigate if this exists, otherwise create it as concrete under the PSP class
+    - Would need to be opt-in as not sure how widespread Agile Studio usage is
 - Change the right-click action on the 'Recents' items to a menu and add the 'share rule' items (it's currently opening the rule by name)
 - A little indicator on an RF for relevant rules to show they're relevant
+    - Maybe also a 'remove' action?
 - Action in branch landing page to set the owner of a branch (with quick action to set to self). May be useful if a branch is reused but metadata wasn't reset
 - When creating a Branch review, offer suggestions based on past reviews or default a reviewer(s) (based on config). If it's always the LSA...why make the user have to manually enter it every time?
+    - Could lookup work parties (assuming that's where reviewers are) of the review WOs create by the current user and suggest the last X uniques
+    - Allow config of one or more via config set, user ID CSV
 - When naming a new test case, offer the option to give it a randomly generated name. Conceptually, the ID of a TC has no purpose as there's no reuse - all the information should be in the label. Anything to reduce the any burden on a developer.
     - we can also allow for this in the 'TC autonaming' configuration, e.g. it can be `TC_DT_HappyPath_d889efh84h`
-- Add to dev studio tracer menu a submenu of sessions to remote trace (save jumping to Admin Studio). Don't forget about privileges
+- Add to Dev Studio tracer menu a submenu of sessions to remote trace (save jumping to Admin Studio). Don't forget about privileges
+    - is remarkably tricky to find the right rule to call to get the list of requestors on all nodes
 - Add to the branch landing page an editable metadata section - e.g. notes, URLs
 - Now we have Pulse in a branch, we can generate a Pulse comment of the rules merged. This may be useful if we reuse branches. Often asking myself 'what was merged earlier'.
     - Perhaps there's another way we can solve this...a merge branch data class or some description. Better than formatted text in a Pulse message. Could evolve into a proper 'commit history' over the application's history. Also capture a 'commit' history for that merge. This is somewhat obviated by DM - idea needs a bit more development
     - Would need to also work for Deployment Manager/Custom Task
-- Dev Studio tab management: close other tabs/tabs to the right, tab reordering (thanks, Stafford)
-- Add a button to create the `RunRecordPrimaryPage` test (or the name of the test page) setup page based on the primary page of the RUT
+- Add a button to create the `RunRecordPrimaryPage` test (or the name of the test page) setup page based on the primary page of the RUT. Personally, I hand-craft the data for all my TCs and I've gotten too good at typing `RunRecordPrimaryPage` over the years
     - Could also be done as a popup to allow user to modify the class before creating (e.g. if want to use subclass of RUT class)
     - Could also be added as an action next to the page assertion to create the page + class specified in that assertion group
+- Add an 'expression editor/tester' button to a Dev Studio toolbar as a sort of 'Pega REPL' we can invoke without needing an expression input to invoke
 
 ## Minor/UI
 
@@ -34,6 +43,7 @@ A mildly curated list of ideas in rough order of development priority/ease.
 ## Meta
 
 - Add a post-installation message to the component import to remind user to update component ruleset version (only if relevant). Alternatively, do it automatically post-install
+    - Also add the same message in the Home widget
 
 ## Big ideas
 
@@ -64,3 +74,11 @@ Technical notes:
 - Don't think we can reuse the relevant rules layer for storage, app-relevant filtering
 - Might want to reuse Favourites, even as a blob, it's 'ok'
 - Link to Access Group, with ability to copy Library to another AG
+
+## Backburner
+
+- Dev Studio tab management: close other tabs/tabs to the right, tab reordering (submitted by Stafford)
+    - This isn't possible using Pega menus as we can't attach actions to the tabs. An alternative is to create a visually identical right-click menu in JS/CSS
+    - Closing the tabs with JS is achievable
+    - Re-ordering might be possible. There's a data page that keeps the tab data. Then we need to add some JS to create the drag and drop.
+    - Parking this item as it's gonna need a bit more non-native Pega build than I like. I'd like to add it if it were simpler to do so
