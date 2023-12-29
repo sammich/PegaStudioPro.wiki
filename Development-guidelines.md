@@ -43,10 +43,17 @@ When an OOTB rule is being overridden, we should check all PSP's supported platf
     - If rule ABC, on `8.8.1`, indicates that it has copy of the rule originally from `08-07-04` (8.7.3) then we should also go to the latest supported minor version and override it from there
     - Repeat until we get a copy that's sourced from `08-06-01` or the lowest supported patch version (e.g. `08-06-04`, 8.6.3)
     - By the end of it we might have these copies of rule ABC for the component:
-        - 08-08-02
-        - 08-07-04
-        - 08-07-01
-        - 08-03-01
+        - `08-08-02`
+        - `08-07-04`
+        - `08-07-01`
+        - `08-03-01`
+- On the rule being overridden, click 'Save as', and put it in a branch suffixed by the RSV of the source (e.g. `PSP-08-07-04`). Makes it unambiguous about where the rules should be merged to
+- From the target system, export the branch and import it into current version system
+   - Using the example above, we would end up with these branches on that PSP Dev app:
+        - `PSP-08-08-02`
+        - `PSP-08-07-04`
+        - `PSP-08-07-01`
+        - `PSP-08-06-01` (anything earlier than `08-06-01` should just be that)
 
 ## Supporting new platform versions (minor, patch)
 
