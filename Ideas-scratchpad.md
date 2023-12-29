@@ -16,7 +16,7 @@ A mildly curated list of ideas in rough order of development priority/ease.
     - Would need to be opt-in as not sure how widespread Agile Studio usage is
 - Change the right-click action on the 'Recents' items to a menu and add the 'share rule' items (it's currently opening the rule by name)
 - A little indicator on an RF for relevant rules to show they're relevant
-    - Maybe also a 'remove' action?
+    - Right-click menu to remove, manage relevant records for the class
 - Action in branch landing page to set the owner of a branch (with quick action to set to self). May be useful if a branch is reused but metadata wasn't reset
 - When creating a Branch review, offer suggestions based on past reviews or default a reviewer(s) (based on config). If it's always the LSA...why make the user have to manually enter it every time?
     - Could lookup work parties (assuming that's where reviewers are) of the review WOs create by the current user and suggest the last X uniques
@@ -32,12 +32,14 @@ A mildly curated list of ideas in rough order of development priority/ease.
 - Add a button to create the `RunRecordPrimaryPage` test (or the name of the test page) setup page based on the primary page of the RUT. Personally, I hand-craft the data for all my TCs and I've gotten too good at typing `RunRecordPrimaryPage` over the years
     - Could also be done as a popup to allow user to modify the class before creating (e.g. if want to use subclass of RUT class)
     - Could also be added as an action next to the page assertion to create the page + class specified in that assertion group
-- Add an 'expression editor/tester' button to a Dev Studio toolbar as a sort of 'Pega REPL' we can invoke without needing an expression input to invoke
+- Add an 'expression editor/tester' button to a Dev Studio toolbar as a sort of 'Pega REPL' we can invoke anywhere
+- Enhance right-click on rules in App Explorer, effectively add the relevant actions from the rule form header
 
 ## Minor/UI
 
 - Remove focusability/taborder from some UI elements in Dev Studio that don't need focus (e.g. the label in run Data Page parameter label)
-- Move rule ID edit from FA to input text. Need to investigate why it was in a FA to begin with
+    - Likely involves changing some codegen
+- Change rule ID edit from FA to input text so it's a simple tab press from label to edit. Need to investigate why it was in a FA to begin with.
 - The new previous check-in UI messages UI needs a bit of a clean up. Perhaps an RDL instead of table to reduce UI business
 
 ## Meta
@@ -46,6 +48,18 @@ A mildly curated list of ideas in rough order of development priority/ease.
     - Also add the same message in the Home widget
 
 ## Big ideas
+
+### Better rule compare
+
+Rules that badly need proper compare.
+
+- Sections (not Views, yet)
+
+Explore how the OOTB compare function works and why it's insufficient for complex blobs.
+
+### Side-by-side view
+
+A new landing page/popup that allows us to show two rules side by side?
 
 ### (Team) Rule Library
 
@@ -72,8 +86,9 @@ How I see this feature:
 
 Technical notes:
 - Don't think we can reuse the relevant rules layer for storage, app-relevant filtering
-- Might want to reuse Favourites, even as a blob, it's 'ok'
+- Might want to reuse Favourites somehow, even as a blob it's ok
 - Link to Access Group, with ability to copy Library to another AG
+- Also have a 'personal' section
 
 ## Backburner
 
