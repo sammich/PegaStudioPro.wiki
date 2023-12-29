@@ -1,0 +1,60 @@
+A mildly curated list of ideas in rough order.
+
+## Regular ideas
+
+- Add to Data page rule form the 'pass parameter page' indicators like in DTs and Activities
+- Restore/Enable the feature to allow optimisation of an arbitrary property. The current wizard has a hidden step controlled by a toggle and parameter you can't actually get to. We want to re-enable it so you can use that part of the wizard to optimise a property that's higher in your class hierarchy without needing to copy it into your class first (temporarily)
+- Add to the tracer menu a 'Terminate my tracer session' action, for those rare situations it's running without a window (save you a trip to Admin Studio)
+- Add an control/action/something to quickly view the 'code' in an expression field that's wider than the control
+- A 'read only' preview (like Activity) for data transforms
+- When checking in a rule, and you're using work items, present a list of recent work items you can click on to populate the field instead of typing or using the default work item in Dev Studio
+- Change the right-click action on the 'Recents' items to a menu and add the 'share rule' items
+- A little indicator for relevant rules to show they're relevant
+- Action in branch landing page to set the owner of a branch. May be useful if a branch is reused but metadata isn't reset
+- When creating a branch review, offer suggestions or default a reviewer(s). If it's always the LSA...why make the user have to manually enter it every time?
+- When naming a new test case, offer the option to give it a randomly generated name. Conceptually, the ID of a TC has no purpose as there's no reuse - all the information should be in the label.
+    - we can also allow for this in the 'TC autonaming' configuration, e.g. it can be `TC_DT_HappyPath_d889efh84h`
+- Add to dev studio tracer menu a submenu of sessions to remote trace (save jumping to Admin Studio). Don't forget about privileges
+- Add to the branch landing page an editable metadata section - e.g. notes, URLs
+- Now we have Pulse in a branch, we can generate a Pulse comment of the rules merged. This may be useful if we reuse branches. Often asking myself 'what was merged earlier'.
+    - Perhaps there's another way we can solve this...a merge branch data class or some description. Better than formatted text in a Pulse message
+    - Would need to also work for Deployment Manager/Custom Task
+
+## Minor/UI
+
+- Remove focusability/taborder from some UI elements in Dev Studio that don't need focus (e.g. the label in run Data Page parameter label)
+- Move rule ID edit from FA to input text. Need to investigate why it was in a FA to begin with.
+
+## Meta
+
+- Add a post-installation message to the component import to remind user to update component ruleset version (only if relevant). Alternatively, do it automatically post-install
+
+## Big ideas
+
+### (Team) Rule Library
+
+A new 'Library' feature that acts as a 'relevant rules' but for a development team. Relevant rules are targeted at specific use citizen use cases, but there's no equivalent for developers/SAs.
+
+But why not use 'Favorites'? Because
+- It's a flat list with little organisation
+- No description on why it should be used
+- Can't use your own favourites and 'Access group' favourites side by side - clunky to switch between
+
+How I see this feature:
+- Behaves like 'Favorites' but enhanced
+    - Can also think of it as a wiki page but integrated into Dev Studio
+- Add any rule to Library, with a description, category, tags
+    - Description can include expression snippets, for example
+- The Library landing page/popup 
+    - can be used to organise the rules
+    - List all the rules, organised by category, or rule type
+    - Click on the rule to open it
+- Library can also be simple snippets
+- Accessed by clicking on a new menu in the Dev Studio toolbar
+    - Opens in a popover, where you can search for a rule or snippet
+- Can also be permanently opened into a popup window
+
+Technical notes:
+- Don't think we can reuse the relevant rules layer for storage, app-relevant filtering
+- Might want to reuse Favourites, even as a blob, it's 'ok'
+- Link to Access Group, with ability to copy Library to another AG
