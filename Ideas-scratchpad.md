@@ -19,6 +19,7 @@ A mildly curated list of ideas in rough order.
 - Now we have Pulse in a branch, we can generate a Pulse comment of the rules merged. This may be useful if we reuse branches. Often asking myself 'what was merged earlier'.
     - Perhaps there's another way we can solve this...a merge branch data class or some description. Better than formatted text in a Pulse message
     - Would need to also work for Deployment Manager/Custom Task
+- Dev Studio tab management: close other tabs/tabs to the right, tab reordering (thanks, Stafford)
 
 ## Minor/UI
 
