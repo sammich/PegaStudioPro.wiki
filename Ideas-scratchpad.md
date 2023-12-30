@@ -3,6 +3,7 @@ A mildly curated list of ideas in rough order of development priority/ease.
 ## Regular ideas
 
 - Add to Data page rule form the 'pass parameter page' indicators like those added for in DTs and Activities
+    - Perhaps only do the most common source types: DT, Activity, RD, and their mapping DTs
     - Or even try embedding the whole parameter form (need a replacement for the parameter validation on the FA, though)
 - Restore/Enable the feature to allow optimisation of an arbitrary property. The current wizard has a hidden step controlled by a toggle and parameter you can't actually get to. We want to re-enable it so you can use that part of the wizard to optimise a property that's higher in your class hierarchy without needing to copy it into your class first (temporarily)
     - `PegaAccel-Task-OptimizeProperty`
