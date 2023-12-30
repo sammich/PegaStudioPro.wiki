@@ -1,5 +1,7 @@
 A mildly curated list of ideas in no particular order, for now.
 
+Ideas on this page should be removed when they are being worked on.
+
 ## Regular ideas
 
 - Add to Data page rule form the 'pass parameter page' indicators like those added for in DTs and Activities
