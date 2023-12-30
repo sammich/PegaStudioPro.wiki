@@ -13,7 +13,10 @@ Ideas on this page should be removed when they are being worked on.
     - The trick here is that the When rule which displays the optional step (`pzCheckValuesForPropertyOptimization`) should only display once for that wizard run. And we want to minimise the rules that are overridden to support this
 - Add to the PSP Tracer menu a 'Terminate my tracer session' action, for those rare situations it's running without a window (save you a trip to Admin Studio)
 - Add an control/action/something to quickly view the 'code' in an expression field that's wider than the control
-- A 'read only' preview (like Activity) for Data Transforms. Should be a implemented as pseudocode.
+- A 'read only' preview (like Activity) for Data Transforms. Should be an implemented as pseudocode
+   - Wouldn't mind a pseudocode version for Activity, too
+   - Could potentially use it for compare - need to see if it has enough utility over the current compare for Activity/DT
+   - Why not build read-only views for EVERY rule?! Use it as a basis for rule reviews. Though it doesn't have good integration into the source rule form itself
 - When checking in a rule, and you're using work items, present a list of recent work items you can click on to populate the field instead of typing or using the default work item in Dev Studio
     - Would need a source for 'recent' work items for the user. Investigate if this exists, otherwise create it as concrete under the PSP class
     - Would need to be opt-in as not sure how widespread Agile Studio usage is
@@ -54,11 +57,13 @@ Ideas on this page should be removed when they are being worked on.
 
 ### Better rule compare
 
-Rules that badly need proper compare.
+Rules that badly need proper compare:
 
-- Sections (not Views, yet)
+- Sections (not Views)
 
-Explore how the OOTB compare function works and why it's insufficient for complex blobs.
+Technical notes:
+- explore how the OOTB compare function works and why it's insufficient for complex blobs such as for Sections.
+- option: convert the rule to XML, sort 
 
 ### Side-by-side view
 
