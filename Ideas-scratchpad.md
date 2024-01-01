@@ -1,6 +1,6 @@
 A mildly curated list of ideas in no particular order, for now.
 
-Ideas on this page should be removed when they are being worked on.
+Ideas on this page should be marked when they are being worked on, and removed some time around release.
 
 ## Regular ideas
 
