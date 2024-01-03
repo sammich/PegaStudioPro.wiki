@@ -1,3 +1,5 @@
+Issues identified that have not been addressed at the time of release.
+
 ## 2023-12-06 1234
 
 - Auto-saving of a session's tabs doesn't work for some tab types (e.g. Ruleset rule list)
