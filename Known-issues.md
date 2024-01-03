@@ -1,0 +1,6 @@
+## 2023-12-06 1234
+
+- Auto-saving of a session's tabs doesn't work for some tab types (e.g. Ruleset rule list)
+- Changing the availability of a rule updates the header colour immediately but doesn't revert after cancelling. This is just a visual issue. Likely caused by underlying platform bug not triggering the refresh condition
+- When updating the ruleset for a rule in a branch, the ruleset isn't shown until a later refresh
+- When updating the ruleset for a rule in a branch, after saving, the system shows a conflict guardrail warning for itself. This is harmless and resolves itself when you check it in
