@@ -11,19 +11,13 @@ Ideas on this page should be marked when they are being worked on, and removed s
 - Add a button to create the `RunRecordPrimaryPage` test (or the name of the test page) setup page based on the primary page of the RUT. Personally, I hand-craft the data for all my TCs and I've gotten too good at typing `RunRecordPrimaryPage` over the years
     - Could also be done as a popup to allow user to modify the class before creating (e.g. if want to use subclass of RUT class)
     - Could also be added as an action next to the page assertion to create the page + class specified in that assertion group
-- Add to Data page rule form the 'pass parameter page' indicators like those added for in DTs and Activities
-    - Perhaps only do the most common source types: DT, Activity, RD, and their mapping DTs as there's just so many...
-    - Or even try embedding the whole parameter form (need a replacement for the parameter validation on the FA, though)
 - Restore/Enable the feature to allow optimisation of an arbitrary property. The current wizard has a hidden step controlled by a toggle and parameter you can't actually get to. We want to re-enable it so you can use that part of the wizard to optimise a property that's higher in your class hierarchy without needing to copy it into your class first (temporarily)
     - `PegaAccel-Task-OptimizeProperty`
     - `rulename:Rule-Navigation RULE-OBJ-PROPERTY!PZRULEFORMTOOLBARMENU`
     - The trick here is that the When rule which displays the optional step (`pzCheckValuesForPropertyOptimization`) should only display once for that wizard run. And we want to minimise the rules that are overridden to support this
-- Add an control/action/something to quickly view the 'code' in an expression field that's wider than the control
-- When checking in a rule, and you're using work items, present a list of recent work items you can click on to populate the field instead of typing or using the default work item in Dev Studio
-    - Would need a source for 'recent' work items for the user. Investigate if this exists, otherwise create it as concrete under the PSP class
-    - Would need to be opt-in as not sure how widespread Agile Studio usage is
-- A little indicator on an RF for relevant rules to show they're relevant
-    - Right-click menu to remove, manage relevant records for the class
+- Add to Data page rule form the 'pass parameter page' indicators like those added for in DTs and Activities
+    - Perhaps only do the most common source types: DT, Activity, RD, and their mapping DTs as there's just so many...
+    - Or even try embedding the whole parameter form (need a replacement for the parameter validation on the FA, though)
 - Action in branch landing page to set the owner of a branch (with quick action to set to self). May be useful if a branch is reused but metadata wasn't reset
 - When creating a Branch review, offer suggestions based on past reviews or default a reviewer(s) (based on config). If it's always the LSA...why make the user have to manually enter it every time?
     - Could lookup work parties (assuming that's where reviewers are) of the review WOs create by the current user and suggest the last X uniques
@@ -31,11 +25,17 @@ Ideas on this page should be marked when they are being worked on, and removed s
 - Add to Dev Studio tracer menu a submenu of sessions to remote trace (save jumping to Admin Studio). Don't forget about privileges
     - is remarkably tricky to find the right rule to call to get the list of requestors on all nodes
 - Add to the branch landing page an editable metadata section - e.g. notes, URLs
+- Add an 'expression editor/tester' button to a Dev Studio toolbar as a sort of 'Pega REPL' we can invoke anywhere
+- When checking in a rule, and you're using work items, present a list of recent work items you can click on to populate the field instead of typing or using the default work item in Dev Studio
+    - Would need a source for 'recent' work items for the user. Investigate if this exists, otherwise create it as concrete under the PSP class
+    - Would need to be opt-in as not sure how widespread Agile Studio usage is
+- A little indicator on an RF for relevant rules to show they're relevant
+    - Right-click menu to remove, manage relevant records for the class
+- Enhance right-click on rules in App Explorer, effectively add the relevant actions from the rule form header
+- Add a control/action/something to quickly view the 'code' in an expression field that's wider than the control
 - Now we have Pulse in a branch, we can generate a Pulse comment of the rules merged. This may be useful if we reuse branches. Often asking myself 'what was merged earlier'.
     - Perhaps there's another way we can solve this...a merge branch data class or some description. Better than formatted text in a Pulse message. Could evolve into a proper 'commit history' over the application's history. Also capture a 'commit' history for that merge. This is somewhat obviated by DM - idea needs a bit more development
     - Would need to also work for Deployment Manager/Custom Task
-- Add an 'expression editor/tester' button to a Dev Studio toolbar as a sort of 'Pega REPL' we can invoke anywhere
-- Enhance right-click on rules in App Explorer, effectively add the relevant actions from the rule form header
 
 ## Minor/UI
 
@@ -43,6 +43,7 @@ Ideas on this page should be marked when they are being worked on, and removed s
     - Likely involves changing some codegen
 - Change rule ID edit from FA to input text so it's a simple tab press from label to edit. Need to investigate why it was in a FA to begin with.
 - The new previous check-in UI messages UI needs a bit of a clean up. Perhaps an RDL instead of table to reduce UI business
+- Investigate delaying the 'auto-open sidebar' action to occur only when the tab is visible, to prevent rendering issues
 
 ## Meta
 
