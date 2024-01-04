@@ -46,8 +46,12 @@ Ideas on this page should be marked when they are being worked on, and removed s
 
 ## Meta
 
-- Add a post-installation message to the component import to remind user to update component ruleset version (only if relevant). Alternatively, do it automatically post-install
-    - Also add the same message in the Home widget
+- Add a post-installation message to the component import
+    - remind user to update component ruleset version (if relevant)
+        - Or do it automatically during post-install
+        - Also add the same message in the Home widget
+    - remind user that if they've changed the default configuration to reset them
+- Add a utility to copy the current app's configuration set over the component's (default) config set
 
 ## Big ideas
 
