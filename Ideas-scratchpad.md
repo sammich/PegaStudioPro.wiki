@@ -8,9 +8,6 @@ Ideas on this page should be marked when they are being worked on, and removed s
     - Perhaps only do the most common source types: DT, Activity, RD, and their mapping DTs as there's just so many...
     - Or even try embedding the whole parameter form (need a replacement for the parameter validation on the FA, though)
 - Action in branch landing page to set the owner of a branch (with quick action to set to self). May be useful if a branch is reused but metadata wasn't reset
-- When creating a Branch review, offer suggestions based on past reviews or default a reviewer(s) (based on config). If it's always the LSA...why make the user have to manually enter it every time?
-    - Could lookup work parties (assuming that's where reviewers are) of the review WOs create by the current user and suggest the last X uniques
-    - Allow config of one or more via config set, user ID CSV
 - Add to Dev Studio tracer menu a submenu of sessions to remote trace (save jumping to Admin Studio). Don't forget about privileges
     - is remarkably tricky to find the right rule to call to get the list of requestors on all nodes
 - Add to the branch landing page an editable metadata section - e.g. notes, URLs
