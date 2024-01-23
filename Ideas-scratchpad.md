@@ -21,7 +21,6 @@ Ideas on this page should be marked when they are being worked on, and removed s
 - Now we have Pulse in a branch, we can generate a Pulse comment of the rules merged. This may be useful if we reuse branches. Often asking myself 'what was merged earlier'.
     - Perhaps there's another way we can solve this...a merge branch data class or some description. Better than formatted text in a Pulse message. Could evolve into a proper 'commit history' over the application's history. Also capture a 'commit' history for that merge. This is somewhat obviated by DM - idea needs a bit more development
     - Would need to also work for Deployment Manager/Custom Task
-- Configurable defaults for PSP operator settings (for now, just override the DT) - see PegaStudioPro-Data-OperatorSettings pyDefault
 
 ## Minor/UI
 
@@ -32,6 +31,7 @@ Ideas on this page should be marked when they are being worked on, and removed s
 
 ## Meta
 
+- Configurable defaults for PSP operator settings (for now, just override the DT) - see PegaStudioPro-Data-OperatorSettings pyDefault
 - Add a post-installation message to the component import
     - remind user to update component ruleset version (if relevant)
         - Or do it automatically during post-install
