@@ -1,5 +1,10 @@
 Issues identified that have not been addressed at the time of release.
 
+## 2024-01
+
+- In some situations, the sidebar overlaps the rule header, covering up some buttons
+- The 'Terminate tracer' action may not always report the correct outcome in the alert box, and may not always work (platform issue). But it does work some of the time...
+
 ## 2023-12-06 1234
 
 - Auto-saving of a session's tabs doesn't work for some tab types (e.g. Ruleset rule list)
