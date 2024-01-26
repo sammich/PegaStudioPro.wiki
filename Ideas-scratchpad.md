@@ -7,6 +7,7 @@ Ideas on this page should be marked when they are being worked on, and removed s
 - Add to Data page rule form the 'pass parameter page' indicators like those added for in DTs and Activities
     - Perhaps only do the most common source types: DT, Activity, RD, and their mapping DTs as there's just so many...
     - Or even try embedding the whole parameter form (need a replacement for the parameter validation on the FA, though)
+- Allow opening of the branch LP into a new window
 - Action in branch landing page to set the owner of a branch (with quick action to set to self). May be useful if a branch is reused but metadata wasn't reset
 - Add to Dev Studio tracer menu a submenu of sessions to remote trace (save jumping to Admin Studio). Don't forget about privileges
     - is remarkably tricky to find the right rule to call to get the list of requestors on all nodes
@@ -25,7 +26,6 @@ Ideas on this page should be marked when they are being worked on, and removed s
 ## Minor/UI
 
 - Remove focusability/taborder from some UI elements in Dev Studio that don't need focus (e.g. the label in run Data Page parameter label)
-    - Likely involves changing some codegen
 - Change rule ID edit from FA to input text so it's a simple tab press from label to edit. Need to investigate why it was in a FA to begin with.
 - Investigate delaying the 'auto-open sidebar' action to occur only when the tab is visible, to prevent rendering issues
 
@@ -48,7 +48,7 @@ Rules that badly need proper compare:
 
 Technical notes:
 - explore how the OOTB compare function works and why it's insufficient for complex blobs such as for Sections.
-- option: convert the rule to XML, sort
+- option: convert the rule to XML, sort...?
 
 ### Comprehensive review 'view' for rules
 
@@ -56,7 +56,7 @@ Rules need a simple 'one view' view that shows everything about the rule without
 
 For example:
 
-- Activity: all loop/when/jump configurations visible, all step configurations open, parameters/local variables visible
+- Activity: all loop/when/jump configurations visible, all step configurations open, parameters/local variables visible (like Preview, but complete)
 - Data transform: all steps expanded, with data transform mappings shown, parameters visible
 
 All rules except those with complex editors (Section, Flow/Data flow, etc.) should be suitable for this. Even for sections/flows, we can possibly do a partial version by do a 'one view' of the config screens for the flow item, or the control, etc.
@@ -67,10 +67,10 @@ A new landing page/popup that allows us to show two rules side by side?
 
 ### (Team) Rule Library
 
-A new 'Library' feature that acts as a 'relevant rules' but for a development team. Relevant rules are targeted at specific use citizen use cases, but there's no equivalent for developers/SAs.
+A new 'Library' feature that acts as a 'relevant rules' but for a development team. Relevant rules are targeted at specific use citizen use cases, but there's no equivalent for developers/SAs. Lack of namespacing, mean utility classes (@baseclass, Code-Pega-List, Work-, Data-, and Enterprise layer) end up being a dumping ground of rules with little discoverability. The idea is to have a team build up their own library/index of rules for easy referencing, and that utilities have more utility.
 
-But why not use 'Favorites'? Because
-- It's a flat list with little organisation
+But why not use 'Favorites'? Because:
+- It's a flat list with little organisation and becomes unwieldy very quickly
 - No description on why it should be used
 - Can't use your own favourites and 'Access group' favourites side by side - clunky to switch between
 
