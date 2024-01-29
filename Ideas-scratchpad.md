@@ -12,7 +12,6 @@ Ideas on this page should be marked when they are being worked on, and removed s
 - Add to Dev Studio tracer menu a submenu of sessions to remote trace (save jumping to Admin Studio). Don't forget about privileges
     - is remarkably tricky to find the right rule to call to get the list of requestors on all nodes
 - Add to the branch landing page an editable metadata section - e.g. notes, URLs
-- Add an 'expression editor/tester' button to a Dev Studio toolbar as a sort of 'Pega REPL' we can invoke anywhere
 - When checking in a rule, and you're using work items, present a list of recent work items you can click on to populate the field instead of typing or using the default work item in Dev Studio
     - Would need a source for 'recent' work items for the user. Investigate if this exists, otherwise create it as concrete under the PSP class
     - Would need to be opt-in as not sure how widespread Agile Studio usage is
@@ -101,3 +100,5 @@ Technical notes:
     - Closing the tabs with JS is achievable
     - Re-ordering might be possible. There's a data page that keeps the tab data. Then we need to add some JS to create the drag and drop.
     - Parking this item as it's gonna need a bit more non-native Pega build than I like. I'd like to add it if it were simpler to do so
+- Add an 'expression editor/tester' button to a Dev Studio toolbar as a sort of 'Pega REPL' we can invoke anywhere
+    - Parking this as it can be made to work, but it's got a little bit less utility than I envisioned
