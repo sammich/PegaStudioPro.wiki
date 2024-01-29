@@ -4,7 +4,7 @@ Ideas on this page should be marked when they are being worked on, and removed s
 
 ## Regular ideas
 
-- Put the current branch as its own tab on the left, showing the rules, with sorting and filtering perhaps
+- Put the current branch as its own tab on the left, showing the rules, with sorting and filtering, in lieu of opening it in a new tab
 - Add to Data page rule form the 'pass parameter page' indicators like those added for in DTs and Activities
     - Perhaps only do the most common source types: DT, Activity, RD, and their mapping DTs as there's just so many...
     - Or even try embedding the whole parameter form (need a replacement for the parameter validation on the FA, though)
@@ -16,7 +16,7 @@ Ideas on this page should be marked when they are being worked on, and removed s
 - Add a control/action/something to quickly view the 'code' in an expression field that's wider than the control
     - UI on this might be a little tricky. Need a nice way to trigger the full view without it getting in the way, without being too repetitive for users
 - Allow opening of the branch LP into a new window
-    - This may not be possible/easy - JS API that opens a landing pages doesn't have any code to open into a new window
+    - This may not be possible/easy - JS API that opens LPs doesn't have any code to open into a new window
 - Add to the branch landing page an editable metadata section - e.g. notes, URLs
 - When checking in a rule, and you're using work items, present a list of recent work items you can click on to populate the field instead of typing or using the default work item in Dev Studio
     - Would need a source for 'recent' work items for the user. Investigate if this exists, otherwise create it as concrete under the PSP class
