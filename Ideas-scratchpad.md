@@ -7,17 +7,19 @@ Ideas on this page should be marked when they are being worked on, and removed s
 - Add to Data page rule form the 'pass parameter page' indicators like those added for in DTs and Activities
     - Perhaps only do the most common source types: DT, Activity, RD, and their mapping DTs as there's just so many...
     - Or even try embedding the whole parameter form (need a replacement for the parameter validation on the FA, though)
-- Allow opening of the branch LP into a new window
 - Action in branch landing page to set the owner of a branch (with quick action to set to self). May be useful if a branch is reused but metadata wasn't reset
 - Add to Dev Studio tracer menu a submenu of sessions to remote trace (save jumping to Admin Studio). Don't forget about privileges
     - is remarkably tricky to find the right rule to call to get the list of requestors on all nodes
+- A little indicator on an RF for relevant rules to show it's relevant
+    - Right-click menu to remove, manage relevant records for the class
+- Add a control/action/something to quickly view the 'code' in an expression field that's wider than the control
+    - UI on this might be a little tricky. Need a nice way to trigger the full view without it getting in the way, without being too repetitive for users
+- Allow opening of the branch LP into a new window
+    - This may not be possible/easy - JS API that opens a landing pages doesn't have any code to open into a new window
 - Add to the branch landing page an editable metadata section - e.g. notes, URLs
 - When checking in a rule, and you're using work items, present a list of recent work items you can click on to populate the field instead of typing or using the default work item in Dev Studio
     - Would need a source for 'recent' work items for the user. Investigate if this exists, otherwise create it as concrete under the PSP class
     - Would need to be opt-in as not sure how widespread Agile Studio usage is
-- A little indicator on an RF for relevant rules to show they're relevant
-    - Right-click menu to remove, manage relevant records for the class
-- Add a control/action/something to quickly view the 'code' in an expression field that's wider than the control
 - Now we have Pulse in a branch, we can generate a Pulse comment of the rules merged. This may be useful if we reuse branches. Often asking myself 'what was merged earlier'.
     - Perhaps there's another way we can solve this...a merge branch data class or some description. Better than formatted text in a Pulse message. Could evolve into a proper 'commit history' over the application's history. Also capture a 'commit' history for that merge. This is somewhat obviated by DM - idea needs a bit more development
     - Would need to also work for Deployment Manager/Custom Task
