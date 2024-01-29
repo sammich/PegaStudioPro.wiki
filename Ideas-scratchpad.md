@@ -4,6 +4,7 @@ Ideas on this page should be marked when they are being worked on, and removed s
 
 ## Regular ideas
 
+- Put the current branch as its own tab on the left, showing the rules, with sorting and filtering perhaps
 - Add to Data page rule form the 'pass parameter page' indicators like those added for in DTs and Activities
     - Perhaps only do the most common source types: DT, Activity, RD, and their mapping DTs as there's just so many...
     - Or even try embedding the whole parameter form (need a replacement for the parameter validation on the FA, though)
