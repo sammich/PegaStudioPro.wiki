@@ -4,8 +4,6 @@ Ideas on this page should be marked when they are being worked on, and removed s
 
 ## Regular ideas
 
-- Put the current branch as its own tab on the left, showing the rules, with sorting and filtering, in lieu of opening it in a new tab
-    - What wrong with the current Branch tab? It's a good overview tool but not good if you're a dev focussed on just what you're working on. E.g. if you want a reference to your rules, if you refresh the current Branch tab, you'll have to expand three levels again. I can't see what was modified last
 - Add to Data page rule form the 'pass parameter page' indicators like those added for in DTs and Activities
     - Perhaps only do the most common source types: DT, Activity, RD, and their mapping DTs as there's just so many...
     - Or even try embedding the whole parameter form (need a replacement for the parameter validation on the FA, though)
