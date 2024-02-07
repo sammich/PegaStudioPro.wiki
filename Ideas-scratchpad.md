@@ -7,7 +7,10 @@ Ideas on this page should be marked when they are being worked on, and removed s
 - Add to Data page rule form the 'pass parameter page' indicators like those added for in DTs and Activities
     - Perhaps only do the most common source types: DT, Activity, RD, and their mapping DTs as there's just so many...
     - Or even try embedding the whole parameter form (need a replacement for the parameter validation on the FA, though)
-- Left sidebar space to see your checked out rules
+- A portal control widget that can highlight details about the section as you hover over it. Very similar to LiveUI but more easily accessible but more readily available
+    - Activated by a keyboard shortcut or a key held down
+    - Hover over any section or control and see details about that element: e.g. source class, property path, control type (basically just metadata already in the data-attributes)
+- Left sidebar space/explorer to see your checked out rules
     - It's easy to forget you have checked out rules because they're only revealed when you take an action
     - Check outs should only be temporary, so having visibility of them means you keep good hygiene
     - Check outs are also what you're working on, so being able to always refer to a list of them is vital
