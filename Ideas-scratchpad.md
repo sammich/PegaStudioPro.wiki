@@ -40,6 +40,7 @@ Ideas on this page should be marked when they are being worked on, and removed s
 ## Meta
 
 - Configurable defaults for PSP operator settings (for now, just override the DT) - see PegaStudioPro-Data-OperatorSettings pyDefault
+- Improve the labelling, or organisation of the settings on the Settings LP
 - Add a post-installation message to the component import
     - remind user to update component ruleset version (if relevant)
         - Or do it automatically during post-install
