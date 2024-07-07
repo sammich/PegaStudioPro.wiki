@@ -4,8 +4,9 @@ Ideas on this page should be marked when they are being worked on, and removed s
 
 ## Regular ideas
 
-- The Save button appears muted if the 'dirty' flag isn't set
-- Change Studio selector in the top-left to be icons instead of a dropdown for faster switching
+- Test cases: Add button to start Tracer for the rule under test
+- Rule form: Save button appears muted if the 'dirty' flag isn't set
+- Dev Studio: Studio selector in the top-left to be icons instead of a dropdown for faster switching
 - Add to Data page rule form the 'pass parameter page' indicators like those added for in DTs and Activities
     - Perhaps only do the most common source types: DT, Activity, RD, and their mapping DTs as there's just so many...
     - Or even try embedding the whole parameter form (need a replacement for the parameter validation on the FA, though)
