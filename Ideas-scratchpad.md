@@ -17,7 +17,7 @@ Ideas on this page should be marked when they are being worked on, and removed s
     - Check outs should only be temporary, so having visibility of them means you keep good hygiene
     - Check outs are also what you're working on, so being able to always refer to a list of them is vital
 - Action in branch landing page to set the owner of a branch (with quick action to set to self). May be useful if a branch is reused but metadata wasn't reset
-- Add to Dev Studio tracer menu a submenu of sessions to remote trace (save jumping to Admin Studio). Don't forget about privileges
+- Add to Dev Studio tracer menu a submenu of sessions to remote trace (save jumping to Admin Studio) (don't forget about privileges)
     - is remarkably tricky to find the right rule to call to get the list of requestors on all nodes
 - A little indicator on an RF for relevant rules to show it's relevant
     - Right-click menu to remove, manage relevant records for the class
