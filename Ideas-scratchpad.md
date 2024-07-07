@@ -23,8 +23,6 @@ Ideas on this page should be marked when they are being worked on, and removed s
     - Right-click menu to remove, manage relevant records for the class
 - Add a control/action/something to quickly view the 'code' in an expression field that's wider than the control
     - UI on this might be a little tricky. Need a nice way to trigger the full view without it getting in the way, without being too repetitive for users
-- Allow opening of the branch LP into a new window
-    - This may not be possible/easy - JS API that opens LPs doesn't have any code to open into a new window
 - Add to the branch landing page an editable metadata section - e.g. notes, URLs
 - When checking in a rule, and you're using work items, present a list of recent work items you can click on to populate the field instead of typing or using the default work item in Dev Studio
     - Would need a source for 'recent' work items for the user. Investigate if this exists, otherwise create it as concrete under the PSP class
@@ -115,3 +113,5 @@ Technical notes:
     - Parking this item as it's gonna need a bit more non-native Pega build than I like. I'd like to add it if it were simpler to do so
 - Add an 'expression editor/tester' button to a Dev Studio toolbar as a sort of 'Pega REPL' we can invoke anywhere
     - Parking this as it can be made to work, but it's got a little bit less utility than I envisioned
+- Allow opening of the branch LP into a new window
+    - This may not be possible/easy - JS API that opens LPs doesn't have any code to open into a new window
