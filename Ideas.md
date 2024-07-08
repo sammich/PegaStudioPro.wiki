@@ -64,7 +64,9 @@ Such as:
 - replaces search
 - literally anything there's a JS API for on the form
 
-What problem does it solve? Needing to constantly switch between typing and mousing just to navigate/use Dev Studio
+What problem does it solve? Needing to constantly switch between typing and mousing just to navigate/use Dev Studio.
+
+Implementation: need to investigate how the UI will work (avoid creating a custom control), it needs to be as fast in loading results as the native search/app explorer, etc. Will need to hook into the JS in Dev Studio to pull a lot of this off.
 
 ### Better compare for rules and data instances
 
