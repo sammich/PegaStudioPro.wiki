@@ -4,6 +4,8 @@ Ideas on this page should be marked when they are being worked on, and removed s
 
 ## Regular ideas
 
+- Tracer: jump to/filter all messages
+- Report definition: show SQL (somehow) when RD is run
 - New rule form: for properties, show the type selector on load (configurable)
 - Test cases: Add button to start Tracer for the rule under test
 - Rule form: Save button appears muted if the 'dirty' flag isn't set
