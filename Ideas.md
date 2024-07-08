@@ -52,6 +52,20 @@ Ideas on this page should be marked when they are being worked on, and removed s
 
 ## Big ideas
 
+### A 'command palette' popup with a terminal-like interface
+
+Perform actions with just your keyboard...like a command prompt. Conceptually like the Jetbrain 'search everywhere' popup (shift-shift shortcut).
+
+Such as:
+- any action you would normally perform on the current rule by clicking: e.g. copy, create new
+- open or create any rule in any class
+- open a landing page
+- open data designer for any class
+- replaces search
+- literally anything there's a JS API for on the form
+
+What problem does it solve? Needing to constantly switch between typing and mousing just to navigate/use Dev Studio
+
 ### Better compare for rules and data instances
 
 Rules that badly need proper compare:
