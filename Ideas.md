@@ -4,6 +4,7 @@ Ideas on this page should be marked when they are being worked on, and removed s
 
 ## Regular ideas
 
+- (Java) Library: table of functions in the library
 - Tracer: jump to/filter all messages
 - Report definition: show SQL (somehow) when RD is run
 - New rule form: for properties, show the type selector on load (configurable)
