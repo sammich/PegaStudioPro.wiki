@@ -4,7 +4,8 @@ Ideas on this page should be marked when they are being worked on, and removed s
 
 ## Regular ideas
 
-- Function: Compile without a popup. Must report any negative compilation result.
+- A way to open to the property browser landing page with inheritance and property types
+- Function: Textarea/field with expression that will call the function, so you can copy or edit it before pasting elsewhere
 - (Java) Library: table of functions in the library
 - Tracer: jump to/filter all messages
 - Report definition: show SQL (somehow) when RD is run
