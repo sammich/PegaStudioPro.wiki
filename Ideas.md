@@ -7,7 +7,6 @@ Ideas on this page should be marked when they are being worked on, and removed s
 - Test case: see other TCs for the same RUT
 - Test suite: run summary also allows you to see and open the failed TC(s)
 - Test suite: one-click to add all TCs from application, and remove deleted
-- Relevant rules landing page: in the relevant rule popup, each row defaults to Properties
 - A way to see descendant classes for a class, and be able to go to it in App Explorer
 - Rule form: icon next to class name to one-click open in App Explorer
     - Maybe even a little popup/menu to show that class's rules - like a mini-Explorer. Useful if you don't want to keep App Explorer as it is. Even with the new navigation functions, you'll lose your expanded class view state
