@@ -4,7 +4,6 @@ Ideas on this page should be marked when they are being worked on, and removed s
 
 ## Regular ideas
 
-- Change the focus outline to have much higher contrast
 - Test case: see other TCs for the same RUT
 - Test suite: run summary also allows you to see and open the failed TC(s)
 - Test suite: one-click to add all TCs from application, and remove deleted
