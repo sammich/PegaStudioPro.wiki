@@ -4,7 +4,6 @@ Ideas on this page should be marked when they are being worked on, and removed s
 
 ## Regular ideas
 
-- Dev Studio: Studio selector in the top-left to be icons instead of a dropdown for faster switching
 - A way to see descendant classes for a class, and be able to go to it in App Explorer
 - Rule form: icon next to class name to one-click open in App Explorer
     - Maybe even a little popup/menu to show that class's rules - like a mini-Explorer. Useful if you don't want to keep App Explorer as it is. Even with the new navigation functions, you'll lose your expanded class view state
