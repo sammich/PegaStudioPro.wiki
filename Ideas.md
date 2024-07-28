@@ -16,8 +16,6 @@ Ideas on this page should be marked when they are being worked on, and removed s
 - (Java) Library: table of functions in the library
 - Tracer: jump to/filter all messages
 - Report definition: show SQL (somehow) when RD is run
-- New rule form: for properties, show the type selector on load (configurable)
-- Test cases: Add button to start Tracer for the rule under test
 - Rule form: Save button appears muted if the 'dirty' flag isn't set
 - Dev Studio: Studio selector in the top-left to be icons instead of a dropdown for faster switching
 - Add to Data page rule form the 'pass parameter page' indicators like those added for in DTs and Activities
