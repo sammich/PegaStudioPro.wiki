@@ -4,19 +4,20 @@ Ideas on this page should be marked when they are being worked on, and removed s
 
 ## Regular ideas
 
-- Test case: see other TCs for the same RUT
-- Test suite: run summary also allows you to see and open the failed TC(s)
-- Test suite: one-click to add all TCs from application, and remove deleted
+- Dev Studio: Studio selector in the top-left to be icons instead of a dropdown for faster switching
 - A way to see descendant classes for a class, and be able to go to it in App Explorer
 - Rule form: icon next to class name to one-click open in App Explorer
     - Maybe even a little popup/menu to show that class's rules - like a mini-Explorer. Useful if you don't want to keep App Explorer as it is. Even with the new navigation functions, you'll lose your expanded class view state
 - Test case: show which (if any) test suites this TC belongs to
+- Test case: see other TCs for the same RUT
+- Test suite: run summary also allows you to see and open the failed TC(s)
+    - You can click on the 'status' to open the test case result, but that's too many clicks
+    - Show status in the test suite screen? Or an overlay
+- Test suite: one-click to add all TCs from application, and remove deleted/non-existent
 - A way to open to the property browser landing page with inheritance and property types
-- Function: Textarea/field with expression that will call the function, so you can copy or edit it before pasting elsewhere. Including the Java style
 - Tracer: jump to/filter all messages
 - Report definition: show SQL (somehow) when RD is run
 - Rule form: Save button appears muted if the 'dirty' flag isn't set
-- Dev Studio: Studio selector in the top-left to be icons instead of a dropdown for faster switching
 - Add to Data page rule form the 'pass parameter page' indicators like those added for in DTs and Activities
     - Perhaps only do the most common source types: DT, Activity, RD, and their mapping DTs as there's just so many...
     - Or even try embedding the whole parameter form (need a replacement for the parameter validation on the FA, though)
