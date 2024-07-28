@@ -13,7 +13,6 @@ Ideas on this page should be marked when they are being worked on, and removed s
 - Test case: show which (if any) test suites this TC belongs to
 - A way to open to the property browser landing page with inheritance and property types
 - Function: Textarea/field with expression that will call the function, so you can copy or edit it before pasting elsewhere. Including the Java style
-- (Java) Library: table of functions in the library
 - Tracer: jump to/filter all messages
 - Report definition: show SQL (somehow) when RD is run
 - Rule form: Save button appears muted if the 'dirty' flag isn't set
