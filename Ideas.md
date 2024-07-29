@@ -2,7 +2,7 @@ A mildly curated list of ideas in no particular order, for now.
 
 Ideas on this page should be marked when they are being worked on, and removed some time around release.
 
-## Regular ideas
+## Small ideas
 
 - A way to see descendant classes for a class, and be able to go to it in App Explorer
 - Rule form: icon next to class name to one-click open in App Explorer
@@ -42,22 +42,11 @@ Ideas on this page should be marked when they are being worked on, and removed s
     - Perhaps there's another way we can solve this...a merge branch data class or some description. Better than formatted text in a Pulse message. Could evolve into a proper 'commit history' over the application's history. Also capture a 'commit' history for that merge. This is somewhat obviated by DM - idea needs a bit more development
     - Would need to also work for Deployment Manager/Custom Task
 
-## Minor/UI
+## Medium ideas
 
-- Remove focusability from some UI elements in Dev Studio that don't need focus (e.g. the label in run Data Page parameter label). Probably easiest to do it via injected JS and setting tabindex=-1
-- Change rule ID edit from FA to input text so it's a simple tab press from label to edit. Need to investigate why it was in a FA to begin with
-- Investigate delaying the 'auto-open sidebar' action to occur only when the tab is visible, to prevent rendering issues
-
-## Meta
-
-- Build a version for each Pega Platform version
-- Configurable defaults for PSP operator settings (for now, just override the DT) - see PegaStudioPro-Data-OperatorSettings pyDefault
-- Improve the labelling, or organisation of the settings on the Settings LP
-- Add a post-installation message to the component import
-    - remind user to update component ruleset version (if relevant)
-        - Or do it automatically during post-install
-        - Also add the same message in the Home widget
-    - remind user that if they've changed the default configuration to reset them
+- Report definition: tool/screen to show:
+    1. which optimised columns aren't listed in the RD (useful for DataTableEditorReports)
+    2. which optimised columns which are also relevant properties on that class aren't listed
 
 ## Big ideas
 
@@ -130,6 +119,23 @@ Technical notes:
 - Might want to reuse Favourites somehow, even as a blob it's ok
 - Link to Access Group, with ability to copy Library to another AG
 - Also have a 'personal' section
+
+## Minor/UI
+
+- Remove focusability from some UI elements in Dev Studio that don't need focus (e.g. the label in run Data Page parameter label). Probably easiest to do it via injected JS and setting tabindex=-1
+- Change rule ID edit from FA to input text so it's a simple tab press from label to edit. Need to investigate why it was in a FA to begin with
+- Investigate delaying the 'auto-open sidebar' action to occur only when the tab is visible, to prevent rendering issues
+
+## Meta
+
+- Build a version for each Pega Platform version
+- Configurable defaults for PSP operator settings (for now, just override the DT) - see PegaStudioPro-Data-OperatorSettings pyDefault
+- Improve the labelling, or organisation of the settings on the Settings LP
+- Add a post-installation message to the component import
+    - remind user to update component ruleset version (if relevant)
+        - Or do it automatically during post-install
+        - Also add the same message in the Home widget
+    - remind user that if they've changed the default configuration to reset them
 
 ## Backburner
 
