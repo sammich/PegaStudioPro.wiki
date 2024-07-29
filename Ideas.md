@@ -4,6 +4,11 @@ Ideas on this page should be marked when they are being worked on, and removed s
 
 ## Small ideas
 
+- Report definition: show little status icons for each row for:
+    - hidden
+    - case insensitive (for filter)
+    - use null (for filter)
+- Report definition: button to reset the sort settings to blank (say, you accidentally set a summarise and now you've got all these columns to reset)
 - A way to see descendant classes for a class, and be able to go to it in App Explorer
 - Rule form: icon next to class name to one-click open in App Explorer
     - Maybe even a little popup/menu to show that class's rules - like a mini-Explorer. Useful if you don't want to keep App Explorer as it is. Even with the new navigation functions, you'll lose your expanded class view state
