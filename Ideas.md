@@ -15,7 +15,6 @@ Ideas on this page should be marked when they are being worked on, and removed s
     - Show status in the test suite screen? Or an overlay
 - Test suite: one-click to add all TCs from application, and remove deleted/non-existent
 - A way to open to the property browser landing page with inheritance and property types
-- The XML view in the generic rule form needs pretty printing with syntax highlighting
 - Tracer: jump to/filter all messages
 - Report definition: show SQL (somehow) when RD is run
 - Rule form: Save button appears muted if the 'dirty' flag isn't set
