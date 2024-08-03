@@ -129,6 +129,7 @@ Technical notes:
 
 ## Meta
 
+- Move `System-User-SessionStore` class into `PegaStudioPro-Data-SessionStore` to consolidate all PSP classes
 - Build a version for each Pega Platform version
 - Configurable defaults for PSP operator settings (for now, just override the DT) - see PegaStudioPro-Data-OperatorSettings pyDefault
 - Improve the labelling, or organisation of the settings on the Settings LP
