@@ -129,7 +129,6 @@ Technical notes:
 
 ## Meta
 
-- Move `System-User-SessionStore` class into `PegaStudioPro-Data-SessionStore` to consolidate all PSP classes
 - Build a version for each Pega Platform version
 - Configurable defaults for PSP operator settings (for now, just override the DT) - see PegaStudioPro-Data-OperatorSettings pyDefault
 - Improve the labelling, or organisation of the settings on the Settings LP
@@ -138,6 +137,13 @@ Technical notes:
         - Or do it automatically during post-install
         - Also add the same message in the Home widget
     - remind user that if they've changed the default configuration to reset them
+
+## Tech debt
+
+- Move `System-User-SessionStore` class into `PegaStudioPro-Data-SessionStore` to consolidate all PSP classes
+- These rules need to be renamed/withdrawn and prefixed with `PSP_`: 
+    - `DefaultSidePanel`
+    - `DefaultSidePanelTopControls`
 
 ## Backburner
 
