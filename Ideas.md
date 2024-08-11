@@ -45,6 +45,12 @@ Ideas on this page should be marked when they are being worked on, and removed s
 
 ## Medium ideas
 
+- 'Check out to branch' menu to be modified to below to remove the unnecessary popup:
+    - Private edit (existing)
+    - Separator
+    - Check out to '<current branch>'
+    - Check out to branch... (change to nested menu)
+        - Other branches in your app
 - Report definition: tool/screen to show:
     1. which optimised columns aren't listed in the RD (useful for DataTableEditorReports)
     2. which optimised columns which are also relevant properties on that class aren't listed
