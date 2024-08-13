@@ -57,6 +57,22 @@ Ideas on this page should be marked when they are being worked on, and removed s
 
 ## Big ideas
 
+### A helpful hints framework
+
+It's if guardrails had a less annoying cousin. Like the Pega Peer Review's 'best practices', but like guardrails in that it runs against your configuration. It'll also have to be extensible like GRs. It would have a home in the PSP sidebar as a new tab.
+
+Guardrails' informational tier is noisy. This feature would allow suggestions without it being forced on you, especially if they have no impact, can be intentional but can't removed for that rule instance.
+
+They may even built on GRs, but only appear in the sidebar under the suggestions tab. They can be justified, and/or marked to ignore. They should be run on the same cadence as GRs. Suggestions should be entirely ignorable.
+
+Note: look into Parapets implementation.
+
+Examples:
+
+- Report definition
+    - detect if your RD uses filters that could benefit from a table index that doesn't exist, or even be run against ES
+- Many informational GRs
+
 ### A 'command palette' popup with a terminal-like interface
 
 Perform actions with just your keyboard...like a command prompt. Conceptually like the Jetbrain 'search everywhere' popup (shift-shift shortcut).
