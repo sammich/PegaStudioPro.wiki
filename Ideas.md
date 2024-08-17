@@ -1,6 +1,6 @@
-A mildly curated list of ideas in no particular order, for now.
+A mildly curated list of ideas in no particular order, for now, that are removed upon dev completion/added to release notes.
 
-Ideas on this page should be marked when they are being worked on, and removed some time around release.
+Any ideas should be fundamentally possible without significant engineering effort. We aren't trying to rebuild Dev Studio, as that introduces far more regression risk than the component should. Ideas should be possible by editing rules closest to the UI layer.
 
 ## Small ideas
 
