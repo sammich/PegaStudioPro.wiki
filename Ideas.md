@@ -99,7 +99,7 @@ Technical notes:
 - explore how the OOTB compare function works and why it's insufficient for complex blobs such as for Sections.
 - option: convert the rule to XML, sort...?
 
-### Comprehensive review 'view' for rules
+### Comprehensive review 'view' for rules (or, see next idea)
 
 Rules need a simple 'one view' view that shows everything about the rule without need to click into other tabs, or to reveal popups that have more configurations. This would be very powerful for a) understanding (a.k.a. grokking) the rule quickly, b) reviewing changes to a rule you might already have familiarity with, which is also useful for comparing two rules
 
@@ -109,6 +109,19 @@ For example:
 - Data transform: all steps expanded, with data transform mappings shown, parameters visible
 
 All rules except those with complex editors (Section, Flow/Data flow, etc.) should be suitable for this. Even for sections/flows, we can possibly do a partial version by do a 'one view' of the config screens for the flow item, or the control, etc.
+
+### A 'source' view - a text, read-only simplified view
+
+Each rule to get a text-only view of the rule/configuration.
+
+This makes it easier to read and understand (aka 'grok'). Easier to compare. More information dense. It's as close to a 'source code' version of Pega's rules as possible. It will be read-only as a true source editing mode would require a lot of work.
+
+It's a very 'power user' tool, but ultimately, I think given experienced Pega users are in short supply, reducing the overhead of them reviewing rule config will be a huge jump in their efficiency.
+
+I can imagine a tool such as this can enable the following features:
+- comparing complex rules with nested configuration in one view
+- proper diff'ing of rules
+- reviewing an entire branch in a single view with diffs just like pull requests with text-based source
 
 ### Side-by-side view
 
