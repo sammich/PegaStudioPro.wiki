@@ -161,6 +161,7 @@ Technical notes:
 - Remove focusability from some UI elements in Dev Studio that don't need focus (e.g. the label in run Data Page parameter label). Probably easiest to do it via injected JS and setting tabindex=-1
 - Change rule ID edit from FA to input text so it's a simple tab press from label to edit. Need to investigate why it was in a FA to begin with
 - Investigate delaying the 'auto-open sidebar' action to occur only when the tab is visible, to prevent rendering issues
+- Remove the tooltip from the PSP Settings rows. When it pops up, it gets in the way
 
 ## Meta
 
