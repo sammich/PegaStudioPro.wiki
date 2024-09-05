@@ -1,9 +1,10 @@
-A mildly curated list of ideas in no particular order, for now, that are removed upon dev completion/added to release notes.
+A mildly curated list of ideas. Will be removed as they are built.
 
 Any ideas should be fundamentally possible without significant engineering effort. We aren't trying to rebuild Dev Studio, as that introduces far more regression risk than the component should. Ideas should be possible by editing rules closest to the UI layer.
 
 ## Small ideas
 
+- Sidebar rule lists (Recents, Branch, App Explorer) should indicate if a particular rule is already open in a tab
 - Tracer settings popup: rearrange and add select all buttons to the event types
 - Logout button above the operator circicon
 - A way to see descendant classes for a class, and be able to go to it in App Explorer
