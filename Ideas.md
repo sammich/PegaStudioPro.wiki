@@ -5,7 +5,6 @@ Any ideas should be fundamentally possible without significant engineering effor
 ## Small ideas
 
 - Sidebar rule lists (Recents, Branch, App Explorer) should indicate if a particular rule is already open in a tab
-- Tracer settings popup: rearrange and add select all buttons to the event types
 - Logout button above the operator circicon
 - A way to see descendant classes for a class, and be able to go to it in App Explorer
 - Rule form: icon next to class name to one-click open in App Explorer
