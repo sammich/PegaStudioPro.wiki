@@ -4,6 +4,7 @@ Any ideas should be fundamentally possible without significant engineering effor
 
 ## Small ideas
 
+- Add optional view for the rule explorers (Recents, Favourites, Branch) to not show the label, and replace it with the rule ID. The OOTB display puts the class and rule ID in the same subtitle line which is often cut off. The rule ID is often a more succinct/shorter descriptor
 - Sidebar rule lists (Recents, Branch, App Explorer) should indicate if a particular rule is already open in a tab
 - Logout button above the operator circicon
 - A way to see descendant classes for a class, and be able to go to it in App Explorer
