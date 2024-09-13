@@ -10,6 +10,8 @@ Any ideas should be fundamentally possible without significant engineering effor
 - A way to see descendant classes for a class, and be able to go to it in App Explorer
 - Rule form: icon next to class name to one-click open in App Explorer
     - Maybe even a little popup/menu to show that class's rules - like a mini-Explorer. Useful if you don't want to keep App Explorer as it is. Even with the new navigation functions, you'll lose your expanded class view state
+- Test case: show time of last run
+- Test case: indicator if rule was edited since last run
 - Test case: show which (if any) test suites this TC belongs to
 - Test case: see other TCs for the same RUT
 - Test suite: run summary also allows you to see and open the failed TC(s)
