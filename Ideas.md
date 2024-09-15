@@ -5,6 +5,7 @@ Any ideas should be fundamentally possible without significant engineering effor
 ## Small ideas
 
 - The header portions of the explorers (e.g. the tabs in the App explorer and class name input) need to be stickied to the top of the section
+- Activity steps should add more descriptive subtext below more methods
 - When viewing the results of a data page, pxResults should be automatically expanded
 - Sidebar rule lists (Recents, Branch, App Explorer) should indicate if a particular rule is already open in a tab
 - Logout button above the operator circicon
