@@ -4,7 +4,8 @@ Any ideas should be fundamentally possible without significant engineering effor
 
 ## Small ideas
 
-- Add optional view for the rule explorers (Recents, Favourites, Branch) to not show the label, and replace it with the rule ID. The OOTB display puts the class and rule ID in the same subtitle line which is often cut off. The rule ID is often a more succinct/shorter descriptor
+- The header portions of the explorers (e.g. the tabs in the App explorer and class name input) need to be stickied to the top of the section
+- When viewing the results of a data page, pxResults should be automatically expanded
 - Sidebar rule lists (Recents, Branch, App Explorer) should indicate if a particular rule is already open in a tab
 - Logout button above the operator circicon
 - A way to see descendant classes for a class, and be able to go to it in App Explorer
@@ -46,6 +47,10 @@ Any ideas should be fundamentally possible without significant engineering effor
 - Now we have Pulse in a branch, we can generate a Pulse comment of the rules merged. This may be useful if we reuse branches. Often asking myself 'what was merged earlier'.
     - Perhaps there's another way we can solve this...a merge branch data class or some description. Better than formatted text in a Pulse message. Could evolve into a proper 'commit history' over the application's history. Also capture a 'commit' history for that merge. This is somewhat obviated by DM - idea needs a bit more development
     - Would need to also work for Deployment Manager/Custom Task
+- Add optional view for the rule explorers (Recents, Favourites, Branch) to not show the label, and replace it with the rule ID. The OOTB display puts the class and rule ID in the same subtitle line which is often cut off. The rule ID is often a more succinct/shorter descriptor
+    - Needs a bit more thought: names do matter more than IDs in specific situations such as Test cases
+    - Overall goal is to make the rule display in these lists to be more compact/dense to fit more but not reduce the utility. Label/ID, class, rule type. Label/ID, class are all long text values, which are necessary to show
+
 
 ## Medium ideas
 
