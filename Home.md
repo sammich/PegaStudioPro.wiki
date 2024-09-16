@@ -1,6 +1,6 @@
 A mildly curated list of ideas. Will be removed as they are built.
 
-Any ideas should be fundamentally possible without significant engineering effort. We aren't trying to rebuild Dev Studio, as that introduces far more regression risk than the component should. Ideas should be possible by editing rules closest to the UI layer.
+All ideas should be fundamentally possible without significant engineering effort. We aren't trying to rebuild Dev Studio, as that introduces far more regression risk than the component should take on. Ideas should be possible by editing rules closest to the UI layer.
 
 ## Small ideas
 
