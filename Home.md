@@ -4,6 +4,9 @@ All ideas should be fundamentally possible without significant engineering effor
 
 ## Small ideas
 
+- Step numbers in activities to show the parent nested levels. I.e. a child step might show `4.1` if it's the first of the fourth step in an activity
+- Add a 'Run Data transform' option to the Clipboard next to the 'Execute Activity' menu item
+- Record history view table filters
 - The header portions of the explorers (e.g. the tabs in the App explorer and class name input) need to be stickied to the top of their container
 - Sidebar rule lists (Recents, Branch, App Explorer) should indicate if a particular rule is already open in a tab
 - Logout button above the operator circicon
@@ -28,10 +31,6 @@ All ideas should be fundamentally possible without significant engineering effor
 - A portal control widget that can highlight details about the section as you hover over it. Very similar to LiveUI but more easily accessible and more readily available
     - Activated by a keyboard shortcut or a key held down
     - Hover over any section or control and see details about that element: e.g. source class, property path, control type (basically just metadata already in the data-attributes)
-- Left sidebar space/explorer to see your checked out rules
-    - It's easy to forget you have checked out rules because they're only revealed when you take an action
-    - Check outs should only be temporary, so having visibility of them means you keep good hygiene
-    - Check outs are also what you're working on, so being able to always refer to a list of them is vital
 - Action in branch landing page to set the owner of a branch (with quick action to set to self). May be useful if a branch is reused but metadata wasn't reset
 - Add to Dev Studio tracer menu a submenu of sessions to remote trace (save jumping to Admin Studio) (don't forget about privileges)
     - is remarkably tricky to find the right rule to call to get the list of requestors on all nodes
@@ -50,7 +49,6 @@ All ideas should be fundamentally possible without significant engineering effor
     - Needs a bit more thought: names do matter more than IDs in specific situations such as Test cases
     - Overall goal is to make the rule display in these lists to be more compact/dense to fit more but not reduce the utility. Label/ID, class, rule type. Label/ID, class are all long text values, which are necessary to show
 
-
 ## Medium ideas
 
 - 'Check out to branch' menu to be modified to below to remove the unnecessary popup:
@@ -62,6 +60,10 @@ All ideas should be fundamentally possible without significant engineering effor
 - Report definition: tool/screen to show:
     1. which optimised columns aren't listed in the RD (useful for DataTableEditorReports)
     2. which optimised columns which are also relevant properties on that class aren't listed
+- Left sidebar space/explorer to see your checked out rules
+    - It's easy to forget you have checked out rules because they're only revealed when you take an action
+    - Check outs should only be temporary, so having visibility of them means you keep good hygiene
+    - Check outs are also what you're working on, so being able to always refer to a list of them is vital
 
 ## Big ideas
 
@@ -176,7 +178,7 @@ Technical notes:
 - Add a reset settings the operator settings
 - Build a version for each Pega Platform version
 - Configurable defaults for PSP operator settings (for now, just override the DT) - see PegaStudioPro-Data-OperatorSettings pyDefault
-- Improve the labelling, or organisation of the settings on the Settings LP
+- Improve the labelling, or organisation of component settings and operator settings
 - Add a post-installation message to the component import
     - remind user to update component ruleset version (if relevant)
         - Or do it automatically during post-install
@@ -185,9 +187,8 @@ Technical notes:
 
 ## Tech debt
 
-- Move `System-User-SessionStore` class into `PegaStudioPro-Data-SessionStore` to consolidate all PSP classes
+- Move `System-User-SessionStore` class into `PegaStudioPro-Data-UserSession` to consolidate all PSP classes
 - These rules need to be renamed/withdrawn and prefixed with `PSP_`: 
-    - `DefaultSidePanel`
     - `DefaultSidePanelTopControls`
 
 ## Backburner
