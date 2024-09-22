@@ -4,6 +4,9 @@ All ideas should be fundamentally possible without significant engineering effor
 
 ## Small ideas
 
+- Clipboard (and anywhere else): show prominently (either at the top, or bolded, etc.) the IDs of a given object
+    - Naive implementation: hardcoded to `pzInsKey`, `pyID`, etc.
+    - Better: look up the keys to that class
 - The 'rule ID' of a new rule form
     - When in 'Disable ID auto-update'-mode, change the read-only + 'Edit' popup to be a simple text input
     - Add an option to have 'Disable ID auto-update' on by default
