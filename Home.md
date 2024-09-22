@@ -4,6 +4,10 @@ All ideas should be fundamentally possible without significant engineering effor
 
 ## Small ideas
 
+- The 'rule ID' of a new rule form
+    - When in 'Disable ID auto-update'-mode, change the read-only + 'Edit' popup to be a simple text input
+    - Add an option to have 'Disable ID auto-update' on by default
+    - Add a button to manually update the ID from the name
 - Step numbers in activities to show the parent nested levels. I.e. a child step might show `4.1` if it's the first of the fourth step in an activity
 - Add a 'Run Data transform' option to the Clipboard next to the 'Execute Activity' menu item
 - Record history view table filters
@@ -166,10 +170,10 @@ Technical notes:
 - Link to Access Group, with ability to copy Library to another AG
 - Also have a 'personal' section
 
-## Minor/UI
+## UI
 
 - Remove focusability from some UI elements in Dev Studio that don't need focus (e.g. the label in run Data Page parameter label). Probably easiest to do it via injected JS and setting tabindex=-1
-- Change rule ID edit from FA to input text so it's a simple tab press from label to edit. Need to investigate why it was in a FA to begin with
+- Fix the tab order and default focussed button in modals
 - Investigate delaying the 'auto-open sidebar' action to occur only when the tab is visible, to prevent rendering issues
 - Remove the tooltip from the PSP Settings rows. When it pops up, it gets in the way
 
