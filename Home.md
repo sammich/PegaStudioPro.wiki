@@ -4,6 +4,7 @@ All ideas should be fundamentally possible without significant engineering effor
 
 ## Small ideas
 
+- View what the changes are in the rule (indicated by the unsaved indicator, *) you've made. So you can see what you've changed before you save. For those times you can't remember what you did...
 - Clipboard (and anywhere else): show prominently (either at the top, or bolded, etc.) the IDs of a given object
     - Naive implementation: hardcoded to `pzInsKey`, `pyID`, etc.
     - Better: look up the keys to that class
