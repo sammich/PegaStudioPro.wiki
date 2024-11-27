@@ -57,6 +57,11 @@ All ideas should be fundamentally possible without significant engineering effor
     - Needs a bit more thought: names do matter more than IDs in specific situations such as Test cases
     - Overall goal is to make the rule display in these lists to be more compact/dense to fit more but not reduce the utility. Label/ID, class, rule type. Label/ID, class are all long text values, which are necessary to show
 
+### App Studio
+
+- Port over Studio quick switcher
+- Launch portals dropdown without needing to go into Preview first 
+
 ## Medium ideas
 
 - 'Check out to branch' menu to be modified to below to remove the unnecessary popup:
