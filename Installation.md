@@ -1,5 +1,7 @@
 ## Selecting the correct version of Pega Studio Pro
 
+Also, check the version compatibility table [here](https://github.com/sammich/PegaStudioPro/blob/main/README.md#available-versions).
+
 1. Ensure you're using the correct version of Pega Studio Pro for your application, **after every component update**   
    
    <img width="634" alt="image" src="https://github.com/user-attachments/assets/a2bec14d-b20f-4677-ad2d-920a22e73f89" />
